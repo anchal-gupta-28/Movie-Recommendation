@@ -1,0 +1,36 @@
+.header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #202020;
+}
+
+.header h1 {
+  margin-bottom: 1rem;
+}
+
+.header form {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.header input {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: none;
+  width: 300px;
+}
+
+.header button {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header button:hover {
+  background-color: #f40612;
+}

@@ -1,0 +1,26 @@
+.movie-card {
+  background-color: #222;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  margin: 0.5rem 0 0;
+}
+
+.movie-card p {
+  color: #ccc;
+  margin-bottom: 1rem;
+}
